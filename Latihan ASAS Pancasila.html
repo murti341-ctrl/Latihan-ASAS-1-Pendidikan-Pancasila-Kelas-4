@@ -1,0 +1,1018 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Latihan ASAS Pancasila</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Konsep: kain batik merah putih dengan ikon rumah adat dan alat musik daerah yang melayang pelan. Bendera kecil berayun di atas halaman. */
+:root {
+  --bg: #fff7f5;
+  --surface: #ffffff;
+  --surface-2: #fff0ee;
+  --line: #f1c8c5;
+  --fg: #3a0d12;
+  --muted: #7a4b50;
+  --red: #c8102e;
+  --red-d: #9b0b22;
+  --c-pg: #c8102e;
+  --c-bs: #9f1239;
+  --c-jd: #d9480f;
+  --c-pk: #be185d;
+  --c-is: #b91c1c;
+  --c-ur: #7f1d1d;
+  --good: #15803d;
+  --bad: #c2410c;
+  --accent: var(--c-pg);
+  --f-display: 'Fredoka', 'Trebuchet MS', system-ui, sans-serif;
+  --f-body: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 17px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0; min-height: 100vh;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+.app { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding-bottom: 48px; padding-top: 22px; }
+
+/* ---------- latar ---------- */
+.space { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: var(--bg); }
+.batik {
+  position: absolute; inset: -80px; opacity: .55; animation: batik 60s linear infinite;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c8102e' stroke-opacity='.12' stroke-width='2'%3E%3Cpath d='M40 4 C52 16 52 28 40 40 C28 28 28 16 40 4Z'/%3E%3Cpath d='M76 40 C64 52 52 52 40 40 C52 28 64 28 76 40Z'/%3E%3Cpath d='M40 76 C28 64 28 52 40 40 C52 52 52 64 40 76Z'/%3E%3Cpath d='M4 40 C16 28 28 28 40 40 C28 52 16 52 4 40Z'/%3E%3C/g%3E%3Ccircle cx='40' cy='40' r='3' fill='%23c8102e' fill-opacity='.14'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23c8102e' fill-opacity='.1'/%3E%3Ccircle cx='80' cy='0' r='3' fill='%23c8102e' fill-opacity='.1'/%3E%3Ccircle cx='0' cy='80' r='3' fill='%23c8102e' fill-opacity='.1'/%3E%3Ccircle cx='80' cy='80' r='3' fill='%23c8102e' fill-opacity='.1'/%3E%3C/svg%3E");
+}
+@keyframes batik { to { transform: translate(80px, 80px); } }
+.stage { position: absolute; inset: 0; }
+.fl { position: absolute; left: var(--x); bottom: -90px; width: var(--s); height: var(--s); color: var(--red); opacity: 0; animation: rise var(--d) linear infinite; animation-delay: var(--dl); }
+.fl svg { width: 100%; height: 100%; animation: sway var(--sw) ease-in-out infinite alternate; }
+@keyframes rise { 0% { transform: translateY(0); opacity: 0; } 8% { opacity: .2; } 92% { opacity: .2; } 100% { transform: translateY(-115vh); opacity: 0; } }
+@keyframes sway { from { transform: translateX(-14px) rotate(-8deg); } to { transform: translateX(14px) rotate(8deg); } }
+.space.cheer .fl { animation-duration: calc(var(--d) * .45); }
+.space.shake .stage { animation: stageShake .5s ease; }
+@keyframes stageShake { 20% { transform: translateX(-10px); } 40% { transform: translateX(10px); } 60% { transform: translateX(-6px); } 80% { transform: translateX(4px); } }
+.flags { position: fixed; top: 0; left: 0; right: 0; height: 36px; z-index: 5; display: flex; justify-content: space-around; pointer-events: none; background: linear-gradient(var(--red) 0 6px, transparent 6px); }
+.flags i { display: block; width: 26px; height: 30px; margin-top: 6px; background: var(--red); clip-path: polygon(0 0, 100% 0, 50% 100%); transform-origin: 50% 0; animation: swing 2.6s ease-in-out infinite alternate; animation-delay: var(--dl); }
+.flags i:nth-child(even) { background: #ffc9c4; }
+@keyframes swing { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+
+/* ---------- header ---------- */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px 14px; }
+.brand { white-space: nowrap; display: flex; align-items: center; gap: 10px; background: none; border: 0; padding: 4px; font-family: var(--f-display); font-weight: 600; font-size: 1.2rem; letter-spacing: .01em; color: var(--red-d); }
+.brand .ico { width: 38px; height: 38px; background: #fff; border: 2px solid var(--red); border-radius: 12px; padding: 3px; color: var(--red); animation: wob 4s ease-in-out infinite alternate; }
+@keyframes wob { from { transform: rotate(-6deg); } to { transform: rotate(6deg) translateY(-2px); } }
+.ico { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.top-r { display: flex; align-items: center; gap: 10px; }
+.score { font-family: var(--f-display); font-weight: 600; background: #fff; border: 2px solid var(--red); border-radius: 999px; padding: 4px 16px; white-space: nowrap; }
+.score b { margin-left: .35em; color: var(--red); font-size: 1.15em; display: inline-block; min-width: 1.2ch; text-align: center; }
+.score.bump b { animation: bump .5s ease; }
+@keyframes bump { 40% { transform: scale(1.5) rotate(-6deg); } }
+.btn { white-space: nowrap; font-family: var(--f-display); font-weight: 500; border: 2px solid var(--red); color: var(--red-d); background: #fff; border-radius: 12px; padding: 9px 18px; transition: transform .15s, background .15s, box-shadow .15s; }
+.btn:hover { background: var(--surface-2); transform: translateY(-2px); box-shadow: 0 6px 14px -8px var(--red); }
+.btn.primary { background: var(--red); color: #fff; border-color: var(--red); font-weight: 600; }
+.btn.primary:hover { background: var(--red-d); }
+.btn.big { font-size: 1.15rem; padding: 12px 28px; }
+.btn[disabled] { opacity: .4; cursor: not-allowed; transform: none; box-shadow: none; }
+
+/* ---------- menu utama ---------- */
+.hero { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; padding-block: 12px 8px; }
+.eyebrow { font-family: var(--f-display); letter-spacing: .1em; text-transform: uppercase; font-size: .82rem; color: var(--muted); }
+h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.1rem, 7.4vw, 3.4rem); line-height: 1.06; margin: 6px 0 12px; text-wrap: balance; color: var(--red-d); }
+h1 span { color: var(--red); background: linear-gradient(transparent 62%, #ffd9d6 62%); }
+.lead { color: var(--muted); max-width: 48ch; margin: 0; }
+.orbit { position: relative; width: 190px; height: 190px; justify-self: center; }
+.orbit .core { position: absolute; inset: 56px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-size: 2.6rem; box-shadow: 0 0 0 6px #fff, 0 0 0 9px var(--red); animation: pulse 3s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.06); } }
+.orbit .rg { position: absolute; inset: 0; animation: spin 36s linear infinite; }
+.ob { position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px; transform: rotate(var(--a)) translateY(-84px) rotate(calc(var(--a) * -1)); }
+.ob span { display: block; width: 100%; height: 100%; border-radius: 50%; background: #fff; border: 2px solid var(--red); color: var(--red); padding: 6px; animation: spin 36s linear infinite reverse; }
+.ob svg { width: 100%; height: 100%; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.card { background: rgba(255, 255, 255, .95); border: 2px solid var(--line); border-radius: 20px; padding: clamp(16px, 4vw, 28px); box-shadow: 0 20px 50px -32px var(--red); }
+.namebox { margin-top: 18px; }
+.namebox label { display: block; font-family: var(--f-display); font-weight: 600; font-size: 1.15rem; margin-bottom: 8px; }
+.namerow { display: flex; flex-wrap: wrap; gap: 12px; }
+.inp { flex: 1 1 220px; min-width: 0; background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 12px 16px; font-size: 1.1rem; font-weight: 700; }
+.inp::placeholder { color: #a98a8d; font-weight: 600; }
+.inp:focus { border-color: var(--red); }
+.err { color: var(--bad); font-weight: 700; margin: 8px 0 0; min-height: 1.5em; }
+.note { color: var(--muted); font-size: .92rem; margin: 6px 0 0; }
+h2 { font-family: var(--f-display); font-weight: 600; font-size: 1.3rem; margin: 22px 0 10px; color: var(--red-d); }
+.tbl-wrap { overflow-x: auto; }
+.tbl { border-collapse: collapse; width: 100%; min-width: 420px; }
+.tbl th, .tbl td { border: 2px solid var(--line); padding: 7px 12px; text-align: center; font-variant-numeric: tabular-nums; }
+.tbl thead th { background: var(--red); color: #fff; font-family: var(--f-display); font-weight: 500; }
+.tbl td:first-child, .tbl th[scope="row"] { text-align: left; }
+.tbl tbody th { font-weight: 700; }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--c); margin-right: 8px; vertical-align: -1px; }
+.tbl tfoot td { font-weight: 800; background: var(--surface-2); }
+.menu-acts { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 4px; }
+
+/* ---------- soal ---------- */
+.qhead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-block: 6px 12px; }
+.chip { font-family: var(--f-display); font-weight: 600; color: #fff; background: var(--accent); border-radius: 999px; padding: 2px 14px; }
+.count { color: var(--muted); font-weight: 700; }
+.who { color: var(--muted); font-weight: 700; max-width: 16ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar { flex: 1 1 140px; height: 12px; background: #fff; border-radius: 99px; overflow: hidden; border: 2px solid var(--red); }
+.bar i { display: block; height: 100%; width: 0; background: var(--red); transition: width .4s; }
+.pts { font-family: var(--f-display); font-size: .9rem; color: var(--accent); margin: 0 0 6px; letter-spacing: .03em; font-weight: 500; }
+.qtext { font-weight: 700; font-size: clamp(1.1rem, 3.2vw, 1.35rem); line-height: 1.5; margin: 0 0 16px; text-wrap: pretty; }
+.fig { display: block; margin: 0 auto 16px; width: 130px; height: 130px; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 12px; color: var(--red); }
+.opts { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.opts.grid { grid-template-columns: repeat(2, 1fr); }
+.opt { width: 100%; display: flex; align-items: center; gap: 14px; text-align: left; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 12px 16px 12px 12px; transition: transform .15s, border-color .15s, background .15s, opacity .2s; }
+.opt:not([disabled]):hover { border-color: var(--accent); transform: translateY(-2px) rotate(-.4deg); box-shadow: 0 8px 16px -12px var(--accent); }
+.opt:not([disabled]):active { transform: scale(.985); }
+.opt[disabled] { cursor: default; }
+.hex { flex: none; width: 42px; height: 42px; display: grid; place-items: center; font-family: var(--f-display); font-weight: 700; font-size: 1.1rem; color: #fff; background: var(--accent); border-radius: 50%; }
+.otext { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.otext .ico { display: block; width: 64px; height: 64px; color: var(--red); }
+.mark { flex: none; font-family: var(--f-display); font-weight: 700; font-size: 1.4rem; width: 1.6rem; text-align: center; }
+.opt.correct { border-color: var(--good); background: #ecfdf3; animation: pop .45s ease; }
+.opt.correct .hex, .opt.correct .chk { background: var(--good); border-color: var(--good); }
+.opt.correct .mark { color: var(--good); }
+.opt.wrong { border-color: var(--bad); background: #fff3e8; animation: shake .45s ease; }
+.opt.wrong .hex, .opt.wrong .chk { background: var(--bad); border-color: var(--bad); }
+.opt.wrong .mark { color: var(--bad); }
+.opt.missed { border: 2px dashed var(--good); }
+.opt.dim { opacity: .55; }
+.chk { flex: none; width: 34px; height: 34px; border-radius: 9px; border: 3px solid var(--accent); display: grid; place-items: center; font-weight: 800; font-size: 1.2rem; color: #fff; }
+.opt.on .chk { background: var(--accent); }
+.opt.on { border-color: var(--accent); background: var(--surface-2); }
+@keyframes pop { 40% { transform: scale(1.03); } }
+@keyframes shake { 20% { transform: translateX(-8px); } 40% { transform: translateX(8px); } 60% { transform: translateX(-5px); } 80% { transform: translateX(4px); } }
+.bs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.bs .opt { justify-content: center; padding: 18px 12px; font-family: var(--f-display); font-weight: 600; font-size: 1.4rem; }
+.pairs { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.pair { display: grid; grid-template-columns: 1fr minmax(120px, 240px); gap: 12px; align-items: center; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 10px 14px; }
+.pair .l { font-weight: 800; font-size: 1.05rem; overflow-wrap: anywhere; }
+.sel { width: 100%; background: var(--surface-2); border: 2px solid var(--line); border-radius: 12px; padding: 9px 12px; font-weight: 700; font-size: 1.02rem; }
+.pair.ok { border-color: var(--good); background: #ecfdf3; }
+.pair.no { border-color: var(--bad); background: #fff3e8; }
+.pair .st { grid-column: 1 / -1; font-size: .95rem; font-weight: 700; }
+.pair.ok .st { color: var(--good); }
+.pair.no .st { color: var(--bad); }
+.parts { display: grid; gap: 14px; }
+.part label { display: block; font-weight: 800; margin-bottom: 6px; }
+.part .inp { width: 100%; flex: none; }
+.part.ok .inp { border-color: var(--good); background: #ecfdf3; }
+.part.no .inp { border-color: var(--bad); background: #fff3e8; }
+.part .st { font-weight: 700; font-size: .95rem; margin: 4px 0 0; }
+.part.ok .st { color: var(--good); }
+.part.no .st { color: var(--bad); }
+textarea.inp { min-height: 84px; resize: vertical; font-weight: 600; }
+.hint { color: var(--muted); font-size: .92rem; margin: 6px 0 0; }
+.checkrow { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
+.fb { margin-top: 18px; border: 2px solid var(--line); border-left-width: 8px; border-radius: 14px; padding: 14px 18px; background: #fff; animation: rise2 .35s ease; }
+.fb.good { border-color: var(--good); background: #f4fdf7; }
+.fb.bad { border-color: var(--bad); background: #fffaf5; }
+.fb h3 { margin: 0 0 4px; font-family: var(--f-display); font-weight: 600; font-size: 1.25rem; }
+.fb.good h3 { color: var(--good); }
+.fb.bad h3 { color: var(--bad); }
+.fb p { margin: 6px 0 0; }
+.fb .ans { font-weight: 800; }
+.fb h4 { margin: 12px 0 4px; font-family: var(--f-display); font-weight: 600; font-size: 1.05rem; color: var(--red-d); }
+.steps { margin: 0; padding-left: 1.3em; display: grid; gap: 4px; }
+@keyframes rise2 { from { opacity: 0; transform: translateY(10px); } }
+.qnav { display: flex; justify-content: space-between; gap: 12px; margin-top: 18px; }
+.cf { position: fixed; width: 12px; height: 12px; z-index: 60; pointer-events: none; }
+
+/* ---------- daftar soal ---------- */
+.ov { position: fixed; inset: 0; z-index: 40; background: rgba(255, 247, 245, .98); overflow-y: auto; padding: max(18px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.ov-in { max-width: 760px; margin: 0 auto; }
+.ov-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.ov h2 { margin: 6px 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: .9rem; margin: 4px 0 6px; }
+.legend span::before { content: ''; display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 3px; vertical-align: -1px; background: var(--c, #fff); border: 2px solid var(--c, var(--line)); }
+.ng-title { font-family: var(--f-display); font-weight: 600; color: var(--c); margin: 16px 0 8px; }
+.ng { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; }
+.nq { height: 44px; border-radius: 10px; border: 2px solid var(--line); background: #fff; font-family: var(--f-display); font-weight: 600; font-variant-numeric: tabular-nums; }
+.nq.ok { background: #dcfce7; border-color: var(--good); color: var(--good); }
+.nq.no { background: #ffedd5; border-color: var(--bad); color: var(--bad); }
+.nq.cur { outline: 3px solid var(--fg); outline-offset: 2px; }
+
+/* ---------- hasil ---------- */
+.res { text-align: center; padding-block: 12px; }
+.who-big { font-family: var(--f-display); font-weight: 700; font-size: clamp(1.5rem, 5vw, 2.1rem); margin: 4px 0 0; overflow-wrap: anywhere; color: var(--red-d); }
+.ring { --p: 0; width: 200px; height: 200px; border-radius: 50%; margin: 12px auto 14px; display: grid; place-items: center; background: conic-gradient(var(--red) calc(var(--p) * 1%), var(--surface-2) 0); position: relative; }
+.ring::before { content: ''; position: absolute; inset: 14px; border-radius: 50%; background: #fff; }
+.ring div { position: relative; font-family: var(--f-display); font-weight: 700; font-size: 3rem; line-height: 1; color: var(--red); }
+.ring small { display: block; font-size: 1rem; color: var(--muted); font-weight: 500; margin-top: 4px; }
+.res h2 { margin: 8px 0; font-size: 1.6rem; }
+.formula { color: var(--muted); font-size: .95rem; margin: 0; }
+.rows { margin: 22px 0; text-align: left; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 8px; }
+
+[data-t="pg"] { --accent: var(--c-pg); }
+[data-t="bs"] { --accent: var(--c-bs); }
+[data-t="jd"] { --accent: var(--c-jd); }
+[data-t="pk"] { --accent: var(--c-pk); }
+[data-t="is"] { --accent: var(--c-is); }
+[data-t="ur"] { --accent: var(--c-ur); }
+
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr; }
+  .orbit { order: -1; justify-self: start; width: 150px; height: 150px; }
+  .orbit .core { inset: 44px; font-size: 2rem; }
+  .ob { width: 36px; height: 36px; margin: -18px; transform: rotate(var(--a)) translateY(-66px) rotate(calc(var(--a) * -1)); }
+  .ob span { padding: 4px; }
+  .brand-name { display: none; }
+  .score { padding: 4px 12px; }
+  .btn { padding: 10px 14px; }
+  .pair { grid-template-columns: 1fr; }
+  .sel { max-width: none; }
+  .who { max-width: 12ch; }
+  .flags i:nth-child(n+9) { display: none; }
+  .opts.grid { gap: 8px; }
+  .opts.grid .opt { padding: 10px 8px; gap: 8px; }
+  .opts.grid .hex, .opts.grid .chk { width: 32px; height: 32px; font-size: .95rem; }
+  .opts.grid .mark { width: 1rem; font-size: 1.1rem; }
+  .otext .ico { width: 54px; height: 54px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .fl { opacity: .15; bottom: auto; top: var(--ty); }
+}
+</style>
+
+<div class="space" id="space" aria-hidden="true"><div class="batik"></div><div class="stage" id="stage"></div></div>
+<div class="flags" id="flags" aria-hidden="true"></div>
+<div class="app">
+  <header class="top">
+    <button class="brand" id="home" type="button" aria-label="Kembali ke menu utama">
+      <svg class="ico" viewBox="0 0 64 64" aria-hidden="true" id="brandIco"></svg>
+      <span class="brand-name">Latihan ASAS Pancasila</span>
+    </button>
+    <div class="top-r">
+      <div class="score" id="scorePill" hidden>Skor <b id="scoreNum">0</b></div>
+      <button class="btn" id="navBtn" type="button" hidden>Daftar soal</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="sStart" aria-labelledby="ttl">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Asesmen Sumatif Akhir Semester · Kelas IV SD</div>
+          <h1 id="ttl">Latihan <span>Pendidikan Pancasila</span></h1>
+          <p class="lead">Ayo kenali keragaman budaya Indonesia sambil berlatih 50 soal sesuai kisi-kisi. Setelah menjawab, kamu langsung tahu benar atau salahnya.</p>
+        </div>
+        <div class="orbit" aria-hidden="true"><div class="rg" id="orbitRing"></div><div class="core">★</div></div>
+      </div>
+
+      <div class="card namebox">
+        <label for="nama">Tulis namamu dulu</label>
+        <div class="namerow">
+          <input class="inp" id="nama" type="text" maxlength="40" autocomplete="off" placeholder="Nama lengkap siswa" enterkeyhint="go">
+          <button class="btn primary big" id="startBtn" type="button">Mulai latihan</button>
+        </div>
+        <p class="err" id="nameErr" role="alert"></p>
+        <div class="menu-acts" id="resumeRow" hidden>
+          <span class="note" id="resumeNote"></span>
+          <button class="btn" id="newBtn" type="button">Mulai baru</button>
+        </div>
+        <p class="note">Jawabanmu tersimpan di perangkat ini. Jika nama diganti, latihan dimulai dari awal.</p>
+      </div>
+
+      <h2>Aturan dan skor</h2>
+      <div class="card">
+        <p style="margin-top:0">Setiap soal hanya bisa dijawab <b>satu kali</b>. Nilai akhir = jumlah skor × 100 ÷ skor maksimal (70).</p>
+        <div class="tbl-wrap"><table class="tbl" id="rules"></table></div>
+      </div>
+    </section>
+
+    <section id="sQuiz" hidden aria-label="Soal latihan">
+      <div class="qhead">
+        <span class="chip" id="chip">Bagian A</span>
+        <span class="count" id="count">Soal 1 dari 50</span>
+        <span class="who" id="who"></span>
+        <div class="bar" role="progressbar" aria-label="Soal yang sudah dijawab" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barWrap"><i id="barFill"></i></div>
+      </div>
+      <div class="card">
+        <p class="pts" id="pts"></p>
+        <p class="qtext" id="qtext"></p>
+        <div id="fig"></div>
+        <div id="area"></div>
+        <div id="fb" role="status" aria-live="polite"></div>
+        <div class="qnav">
+          <button class="btn" id="prev" type="button">‹ Sebelumnya</button>
+          <button class="btn" id="next" type="button">Berikutnya ›</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="sResult" hidden aria-labelledby="rttl">
+      <div class="card res">
+        <div class="eyebrow">Hasil latihan ASAS Pendidikan Pancasila Kelas IV</div>
+        <p class="who-big" id="rName"></p>
+        <div class="ring" id="ring" role="img" aria-label="Nilai akhir"><div><span id="rScore">0</span><small>nilai akhir</small></div></div>
+        <h2 id="rttl">Kerja bagus!</h2>
+        <p class="formula" id="rFormula"></p>
+        <p class="lead" id="rMsg" style="margin:8px auto 0"></p>
+        <div class="rows"><div class="tbl-wrap"><table class="tbl" id="rTable"></table></div></div>
+        <div class="acts">
+          <button class="btn primary" id="rReview" type="button">Tinjau soal</button>
+          <button class="btn" id="rReset" type="button">Ulangi dari awal</button>
+          <button class="btn" id="rHome" type="button">Menu utama</button>
+        </div>
+        <p class="note" style="margin-top:14px">Foto layar halaman ini untuk diperlihatkan kepada gurumu.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Daftar soal" hidden>
+  <div class="ov-in">
+    <div class="ov-head"><h2>Daftar soal</h2><button class="btn" id="ovClose" type="button">Tutup</button></div>
+    <div class="legend"><span style="--c:var(--good)">Benar</span><span style="--c:var(--bad)">Salah</span><span>Belum dijawab</span></div>
+    <div id="ovBody"></div>
+    <div class="acts" style="margin-top:22px"><button class="btn primary" id="ovResult" type="button">Lihat skor</button></div>
+  </div>
+</div>
+
+<script>
+/* 50 soal ASAS Pendidikan Pancasila Kelas IV, urutan dan bentuk soal mengikuti kisi-kisi.
+   t: pg, bs, jd, pk, is, ur. Pilihan berbentuk gambar ditulis [[nama_ikon]].
+   e: pembahasan langkah demi langkah (ditampilkan saat jawaban salah). */
+const SOAL = [];
+function S(o) { SOAL.push(o); }
+
+/* ---------- ikon ilustrasi sederhana (garis, 64x64) ---------- */
+const ICONS = {
+  gadang: { alt: 'Rumah Gadang', svg: `<path d="M4 36 Q14 31 12 12 Q22 27 32 27 Q42 27 52 12 Q50 31 60 36 Z" fill="currentColor" fill-opacity=".22"/><path d="M12 36 H52 L49 50 H15 Z"/><path d="M28 50 V42 H36 V50"/><path d="M15 50 V59 M32 50 V59 M49 50 V59"/><path d="M18 41 H24 M40 41 H46"/>` },
+  honai: { alt: 'Honai', svg: `<path d="M10 32 L32 6 L54 32 Z" fill="currentColor" fill-opacity=".22"/><path d="M16 32 V54 H48 V32"/><path d="M27 54 V44 Q32 38 37 44 V54"/><path d="M23 20 H41 M17 27 H47"/>` },
+  tongkonan: { alt: 'Tongkonan', svg: `<path d="M3 11 C7 27 19 31 32 31 C45 31 57 27 61 11 C55 21 45 24 32 24 C19 24 9 21 3 11 Z" fill="currentColor" fill-opacity=".3"/><path d="M13 31 L51 31 L47 49 H17 Z"/><path d="M18 49 V59 M32 49 V59 M46 49 V59"/><path d="M22 38 L26 42 L30 38 L34 42 L38 38 L42 42"/>` },
+  joglo: { alt: 'Joglo', svg: `<path d="M32 5 L44 19 H20 Z" fill="currentColor" fill-opacity=".22"/><path d="M8 33 L18 19 H46 L56 33 Z" fill="currentColor" fill-opacity=".22"/><path d="M13 33 V53 M24 33 V53 M40 33 V53 M51 33 V53"/><path d="M8 53 H56"/>` },
+  angklung: { alt: 'Angklung', svg: `<path d="M10 10 V54 M54 10 V54 M10 12 H54 M10 52 H54"/><rect x="18" y="16" width="7" height="28" rx="1" fill="currentColor" fill-opacity=".25"/><rect x="29" y="14" width="7" height="34" rx="1" fill="currentColor" fill-opacity=".25"/><rect x="40" y="18" width="7" height="22" rx="1" fill="currentColor" fill-opacity=".25"/><path d="M6 58 H18 M46 58 H58"/>` },
+  sasando: { alt: 'Sasando', svg: `<path d="M32 56 L6 18 Q32 4 58 18 Z" fill="currentColor" fill-opacity=".18"/><path d="M32 56 L14 14 M32 56 L22 9 M32 56 V7 M32 56 L42 9 M32 56 L50 14"/><rect x="26" y="18" width="12" height="38" rx="3" fill="currentColor" fill-opacity=".12"/><path d="M29 22 V52 M32 22 V52 M35 22 V52"/>` },
+  tifa: { alt: 'Tifa', svg: `<ellipse cx="32" cy="16" rx="13" ry="5" fill="currentColor" fill-opacity=".3"/><path d="M19 16 L23 50 Q32 57 41 50 L45 16"/><path d="M21 26 L27 33 L32 26 L37 33 L43 26"/><path d="M23 40 L28 46 L32 40 L36 46 L41 40"/>` },
+  gitar: { alt: 'Gitar listrik', svg: `<path d="M30 36 L52 12" stroke-width="4"/><rect x="50" y="5" width="8" height="10" rx="2" transform="rotate(40 54 10)"/><path d="M18 36 Q10 40 12 50 Q18 58 28 52 Q34 48 32 42 Q36 38 30 32 Q24 30 18 36 Z" fill="currentColor" fill-opacity=".22"/><path d="M20 47 L28 39"/><circle cx="23" cy="45" r="1.6" fill="currentColor"/>` },
+  jembatan: { alt: 'Jembatan', svg: `<path d="M4 38 H60"/><path d="M18 14 V50 M46 14 V50"/><path d="M4 36 Q11 26 18 14 Q32 40 46 14 Q53 26 60 36"/><path d="M26 29 V38 M32 33 V38 M38 29 V38"/><path d="M2 54 Q8 50 14 54 T26 54 T38 54 T50 54 T62 54"/>` },
+  bendungan: { alt: 'Bendungan', svg: `<path d="M10 14 H54 L47 46 H17 Z" fill="currentColor" fill-opacity=".22"/><path d="M19 22 H45 M21 30 H43 M23 38 H41"/><path d="M2 28 Q5 24 8 28 M2 40 Q5 36 8 40"/><path d="M24 46 V57 M32 46 V59 M40 46 V57"/>` },
+  gedung: { alt: 'Gedung sekolah', svg: `<rect x="14" y="10" width="36" height="44" fill="currentColor" fill-opacity=".15"/><path d="M20 16h6v6h-6z M29 16h6v6h-6z M38 16h6v6h-6z M20 27h6v6h-6z M29 27h6v6h-6z M38 27h6v6h-6z"/><path d="M28 54 V43 H36 V54"/><path d="M8 54 H56"/>` },
+  gunung: { alt: 'Gunung', svg: `<path d="M4 52 L24 16 L36 36 L44 26 L60 52 Z" fill="currentColor" fill-opacity=".18"/><path d="M18 27 L24 16 L30 27 L26 25 L24 29 L21 25 Z" fill="currentColor"/>` },
+  siger: { alt: 'Mahkota siger', svg: `<path d="M14 40 V22 L21 32 L27 16 L32 30 L37 16 L43 32 L50 22 V40 Z" fill="currentColor" fill-opacity=".25"/><path d="M14 40 H50 V48 H14 Z"/><circle cx="32" cy="44" r="2" fill="currentColor"/><path d="M20 44 H25 M39 44 H44"/>` }
+};
+
+/* ===== A. PILIHAN GANDA (1-20) ===== */
+S({ t: 'pg', q: `Aturan yang dibuat secara resmi, ditulis dalam dokumen, dan memiliki sanksi yang jelas disebut norma ....`, c: `tertulis`, w: [`tidak tertulis`, `kebiasaan`, `kesopanan`],
+  e: [`Norma tertulis dibuat resmi oleh lembaga yang berwenang dan dituliskan, misalnya peraturan sekolah, peraturan desa, dan undang-undang.`, `Sanksinya jelas dan tertulis.`, `Norma tidak tertulis hidup dalam kebiasaan masyarakat dan tidak dituliskan dalam dokumen.`] });
+S({ t: 'pg', q: `Contoh aturan tidak tertulis di masyarakat adalah ....`, c: `menyapa tetangga saat bertemu di jalan`, w: [`memakai helm saat mengendarai sepeda motor`, `membayar pajak kendaraan bermotor`, `mematuhi rambu lalu lintas`],
+  e: [`Aturan tidak tertulis tidak dituliskan dalam dokumen resmi, tetapi dipatuhi karena kebiasaan dan kesopanan.`, `Menyapa tetangga adalah kebiasaan baik yang tidak tertulis.`, `Helm, pajak kendaraan, dan rambu lalu lintas diatur dalam peraturan tertulis.`] });
+S({ t: 'pg', q: `Dika mengendarai sepeda motor di jalan raya tanpa memakai helm dan tidak membawa SIM. Polisi lalu lintas menghentikannya. Akibat hukum yang harus diterima Dika adalah ....`, c: `ditilang dan harus membayar denda sesuai aturan`, w: [`tidak mendapat sanksi karena baru sekali melanggar`, `hanya ditegur oleh tetangga`, `mendapat hadiah dari petugas`],
+  e: [`Aturan lalu lintas adalah aturan tertulis yang memiliki sanksi.`, `Pengendara yang melanggar, misalnya tanpa helm dan tanpa SIM, akan ditilang dan dikenai denda.`, `Sanksi ini bertujuan agar pengendara tertib dan selamat di jalan.`] });
+S({ t: 'pg', q: `Sebelum berangkat sekolah, kewajiban utama seorang anak di rumah adalah ....`, c: `merapikan tempat tidur dan menyiapkan perlengkapan sekolah`, w: [`menonton televisi sampai puas`, `bermain gawai sambil menunggu waktu`, `meminta ibu menyiapkan semua keperluan`],
+  e: [`Kewajiban adalah sesuatu yang harus dilakukan.`, `Anak wajib membantu pekerjaan sederhana di rumah dan menyiapkan perlengkapan sekolahnya sendiri.`, `Menonton televisi dan bermain gawai adalah hiburan, bukan kewajiban.`] });
+S({ t: 'pg', q: `Pemimpin desa yang dipilih langsung oleh warga melalui pemilihan (pesta demokrasi) disebut ....`, c: `Kepala Desa`, w: [`Lurah`, `Camat`, `Sekretaris Desa`],
+  e: [`Kepala desa dipilih langsung oleh warga desa dalam pemilihan kepala desa.`, `Lurah memimpin kelurahan dan berstatus PNS yang diangkat pemerintah.`, `Camat memimpin kecamatan, sedangkan Sekretaris Desa membantu kepala desa.`] });
+S({ t: 'pg', q: `Berbeda dengan kepala desa, seorang lurah merupakan ....`, c: `pegawai negeri sipil (PNS) yang diangkat oleh pemerintah`, w: [`warga yang dipilih langsung oleh penduduk`, `tokoh adat yang dipilih turun-temurun`, `anggota Badan Permusyawaratan Desa`],
+  e: [`Kelurahan dipimpin oleh lurah yang berstatus PNS.`, `Lurah diangkat oleh bupati atau wali kota, tidak dipilih langsung oleh warga.`, `Yang dipilih langsung oleh warga adalah kepala desa.`] });
+S({ t: 'pg', q: `Indonesia adalah negara kepulauan yang terdiri atas ribuan pulau. Pengaruh keadaan geografis ini terhadap budaya adalah ....`, c: `setiap daerah mengembangkan budaya yang berbeda-beda`, w: [`semua daerah memiliki budaya yang sama`, `budaya daerah tidak dapat berkembang`, `masyarakat antarpulau dilarang berhubungan`],
+  e: [`Pulau-pulau di Indonesia dipisahkan oleh laut, selat, dan pegunungan.`, `Masyarakat tiap daerah hidup terpisah dan menyesuaikan diri dengan lingkungan alamnya.`, `Karena itu lahir budaya yang beragam: bahasa, rumah adat, tarian, dan pakaian adat yang berbeda-beda.`] });
+S({ t: 'pg', q: `Rumah adat dari Sumatera Barat yang atapnya melengkung runcing seperti tanduk kerbau (bagonjong) ditunjukkan oleh gambar ....`, c: `[[gadang]]`, w: [`[[honai]]`, `[[gedung]]`, `[[joglo]]`],
+  e: [`Rumah adat Sumatera Barat bernama Rumah Gadang.`, `Ciri khasnya atap melengkung runcing seperti tanduk kerbau dan bentuknya panggung.`, `Honai adalah rumah adat Papua dan Joglo rumah adat Jawa Tengah. Gambar lainnya adalah gedung sekolah.`] });
+S({ t: 'pg', q: `Pemuda di Nias melompati susunan batu setinggi kira-kira dua meter sebagai tanda bahwa ia telah dewasa. Tradisi ini bernama ....`, c: `lompat batu (Fahombo)`, w: [`Pasola`, `Ngaben`, `Rambu Solo`],
+  e: [`Lompat batu (Fahombo) adalah tradisi pemuda Nias di Sumatera Utara.`, `Pasola adalah perang berkuda dari Sumba, Ngaben adalah upacara pembakaran jenazah di Bali, dan Rambu Solo adalah upacara pemakaman di Toraja.`] });
+S({ t: 'pg', q: `Perhatikan gambar alat musik berikut. Nama alat musik tradisional tersebut adalah ....`, fig: { t: 'icon', k: 'angklung' }, c: `Angklung`, w: [`Sasando`, `Tifa`, `Gong`],
+  e: [`Angklung terbuat dari tabung-tabung bambu yang dipasang pada bingkai bambu dan dimainkan dengan cara digoyangkan.`, `Angklung berasal dari Jawa Barat.`, `Sasando berasal dari Nusa Tenggara Timur dan tifa dari Maluku dan Papua.`] });
+S({ t: 'pg', q: `Tari tradisional dari Sumatera Barat yang penarinya menari sambil memegang piring di telapak tangan disebut ....`, c: `Tari Piring`, w: [`Tari Kecak`, `Tari Pendet`, `Tari Saman`],
+  e: [`Tari Piring berasal dari Sumatera Barat. Penari menari dengan piring di tangannya.`, `Tari Kecak dan Tari Pendet dari Bali, sedangkan Tari Saman dari Aceh.`] });
+S({ t: 'pg', q: `Lagu daerah "Ampar-Ampar Pisang" berasal dari provinsi ....`, c: `Kalimantan Selatan`, w: [`Kalimantan Timur`, `Sulawesi Selatan`, `Jawa Barat`],
+  e: [`"Ampar-Ampar Pisang" adalah lagu daerah dari Kalimantan Selatan.`, `Contoh lagu daerah lain: "Apuse" dari Papua, "Ayam Den Lapeh" dari Sumatera Barat, dan "Cublak-Cublak Suweng" dari Jawa Tengah.`] });
+S({ t: 'pg', q: `Dina melihat warga desanya menampilkan tarian daerah pada acara peringatan hari besar. Sikap positif yang harus dilakukan Dina adalah ....`, c: `ikut menonton dengan tertib, menghargai penampilan, dan belajar menari`, w: [`mengejek gerakan penari karena terlihat kuno`, `meninggalkan acara karena merasa bosan`, `mengatakan bahwa budaya asing lebih bagus`],
+  e: [`Melestarikan budaya berarti menghargai, mencintai, dan ikut menjaganya.`, `Menonton dengan tertib dan belajar menari adalah wujud sikap positif.`, `Mengejek atau menganggap budaya sendiri kuno dapat membuat budaya daerah terlupakan.`] });
+S({ t: 'pg', q: `Reno murid baru dari daerah lain. Logat bicaranya berbeda sehingga beberapa temannya menertawakannya. Tindakan yang tepat agar kelas tetap rukun dan bersatu adalah ....`, c: `mengajak teman-teman menghargai perbedaan logat dan berteman dengan Reno`, w: [`ikut menertawakan agar diterima teman`, `membiarkan saja karena bukan urusan kita`, `menyuruh Reno mengganti logatnya sekarang juga`],
+  e: [`Perbedaan logat dan bahasa adalah bagian dari keberagaman budaya Indonesia.`, `Menghargai perbedaan dan berteman dengan Reno menjaga persatuan.`, `Mengejek, membiarkan, atau memaksa Reno berubah hanya akan membuatnya sedih dan memecah kerukunan.`] });
+S({ t: 'pg', q: `Murid berhak merasa aman di sekolah dan terlindung dari kekerasan atau perundungan. Tujuan pemberian hak perlindungan ini adalah agar murid ....`, c: `dapat belajar dengan tenang dan nyaman`, w: [`bebas melanggar tata tertib`, `tidak perlu menghormati guru`, `terbebas dari semua kewajiban`],
+  e: [`Hak perlindungan diberikan supaya murid merasa aman.`, `Murid yang aman dan nyaman dapat belajar dengan tenang.`, `Hak tidak berarti boleh melanggar aturan atau meninggalkan kewajiban.`] });
+S({ t: 'pg', q: `Contoh tindakan yang menunjukkan kewajiban murid menjaga kebersihan sekolah adalah ....`, c: `ikut piket kelas dan membuang sampah pada tempatnya`, w: [`membiarkan sampah di laci meja`, `menyuruh teman membersihkan kelas`, `mencoret dinding agar kelas berwarna`],
+  e: [`Kewajiban murid antara lain menjaga kebersihan sekolah.`, `Ikut piket dan membuang sampah pada tempatnya adalah wujudnya.`, `Membiarkan sampah, menyuruh teman, dan mencoret dinding merusak kebersihan.`] });
+S({ t: 'pg', q: `Lembaga desa yang menampung aspirasi masyarakat dan mengawasi kinerja kepala desa adalah ....`, c: `Badan Permusyawaratan Desa (BPD)`, w: [`Badan Usaha Milik Desa (BUMDes)`, `Karang Taruna`, `Rukun Warga (RW)`],
+  e: [`BPD (Badan Permusyawaratan Desa) menampung aspirasi warga dan mengawasi kepala desa.`, `BUMDes mengelola usaha milik desa, Karang Taruna adalah wadah pemuda desa, dan RW adalah lingkungan di bawah desa atau kelurahan.`] });
+S({ t: 'pg', q: `Sungai, gunung, dan hutan adalah bentukan alam tanpa campur tangan manusia. Lingkungan seperti ini disebut lingkungan ....`, c: `alami`, w: [`buatan`, `sosial`, `budaya`],
+  e: [`Lingkungan alami terbentuk oleh alam, tanpa dibuat manusia.`, `Lingkungan buatan dibuat manusia, misalnya jembatan dan waduk.`] });
+S({ t: 'pg', q: `Berikut ini yang termasuk lingkungan buatan adalah ....`, c: `bendungan`, w: [`gunung`, `selat`, `pantai`],
+  e: [`Bendungan dibangun oleh manusia untuk menampung air, jadi termasuk lingkungan buatan.`, `Gunung, selat, dan pantai terbentuk secara alami.`] });
+S({ t: 'pg', q: `Menjelang Hari Kemerdekaan, warga satu RT yang berbeda suku dan agama bekerja bakti dengan rukun: membersihkan jalan, mengecat pagar, dan memasang bendera. Sikap warga tersebut mengamalkan Pancasila ....`, c: `sila ke-3: Persatuan Indonesia`, w: [`sila ke-1: Ketuhanan Yang Maha Esa`, `sila ke-2: Kemanusiaan yang Adil dan Beradab`, `sila ke-4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan`],
+  e: [`Warga yang berbeda suku dan agama bekerja sama dengan rukun.`, `Bekerja sama demi kepentingan bersama dan menjaga kerukunan adalah pengamalan sila ke-3, Persatuan Indonesia.`, `Sila ke-1 tentang keimanan, sila ke-2 tentang sikap adil dan beradab, dan sila ke-4 tentang musyawarah.`] });
+
+/* ===== B. BENAR / SALAH (21-25) ===== */
+S({ t: 'bs', q: `Murid yang datang terlambat ke sekolah tidak melanggar tata tertib asalkan tidak ada yang marah.`, k: false,
+  e: [`Tata tertib sekolah mengatur jam masuk.`, `Datang terlambat adalah pelanggaran tata tertib, siapa pun yang melihat.`, `Jadi pernyataan itu SALAH. Berangkatlah lebih awal agar tidak terlambat.`] });
+S({ t: 'bs', q: `Membuang sampah pada tempatnya membantu menjaga kebersihan sekolah.`, k: true,
+  e: [`Sampah yang dibuang pada tempatnya membuat sekolah bersih, sehat, dan nyaman.`, `Jadi pernyataan itu BENAR.`] });
+S({ t: 'bs', q: `Murid berhak bertanya dan mengemukakan pendapat di kelas dengan cara yang sopan.`, k: true,
+  e: [`Hak murid di kelas antara lain bertanya dan menyampaikan pendapat.`, `Hak itu dijalankan dengan sopan, misalnya mengangkat tangan dan menunggu giliran.`, `Jadi pernyataan itu BENAR.`] });
+S({ t: 'bs', q: `Lurah dipilih langsung oleh rakyat melalui pemilihan, sama seperti kepala desa.`, k: false,
+  e: [`Lurah adalah PNS yang diangkat oleh bupati atau wali kota.`, `Yang dipilih langsung oleh warga adalah kepala desa.`, `Jadi pernyataan itu SALAH.`] });
+S({ t: 'bs', q: `Perhatikan gambar. Rumah adat Papua bernama Honai berbentuk bulat dengan atap kerucut dari jerami atau ilalang.`, fig: { t: 'icon', k: 'honai' }, k: true,
+  e: [`Honai adalah rumah adat suku di Pegunungan Papua.`, `Bentuknya bulat dan atapnya kerucut dari jerami atau ilalang, sehingga hangat di daerah yang dingin.`, `Jadi pernyataan itu BENAR.`] });
+
+/* ===== C. MENJODOHKAN (26-30) ===== */
+S({ t: 'jd', q: `Pasangkan setiap kejadian dengan hak anak yang sesuai!`,
+  left: [`Ayah dan ibu memeluk dan menyayangi Rani`, `Rani dibawa ke dokter saat sakit`, `Rani disekolahkan oleh orang tuanya`, `Rani dijaga agar aman dari bahaya`],
+  right: [`Hak mendapat pendidikan`, `Hak mendapat perlindungan`, `Hak mendapat kasih sayang`, `Hak mendapat kesehatan`], key: [2, 3, 0, 1],
+  e: [`Hak adalah sesuatu yang seharusnya kita terima.`, `Dipeluk dan disayangi adalah hak mendapat kasih sayang.`, `Dibawa ke dokter adalah hak mendapat kesehatan.`, `Disekolahkan adalah hak mendapat pendidikan.`, `Dijaga dari bahaya adalah hak mendapat perlindungan.`] });
+S({ t: 'jd', q: `Pasangkan setiap perbuatan dengan kewajiban anak yang sesuai!`,
+  left: [`Menyapu halaman rumah bersama ibu`, `Mengerjakan PR tanpa menyontek`, `Mencium tangan orang tua sebelum berangkat`, `Merapikan mainan setelah dipakai`],
+  right: [`Menghormati orang tua`, `Membantu pekerjaan orang tua`, `Menjaga kebersihan rumah`, `Belajar dengan jujur`], key: [1, 3, 0, 2],
+  e: [`Kewajiban adalah sesuatu yang harus kita lakukan.`, `Menyapu halaman adalah membantu pekerjaan orang tua.`, `Mengerjakan PR tanpa menyontek adalah belajar dengan jujur.`, `Mencium tangan orang tua adalah menghormati orang tua.`, `Merapikan mainan adalah menjaga kebersihan rumah.`] });
+S({ t: 'jd', q: `Pasangkan setiap pernyataan dengan tokoh pemerintahan yang tepat!`,
+  left: [`Dipilih langsung oleh warga desa`, `Memimpin kelurahan dan berstatus PNS`, `Memimpin wilayah kecamatan`, `Membantu kepala desa dalam urusan administrasi`],
+  right: [`Kepala Desa`, `Lurah`, `Camat`, `Sekretaris Desa`], key: [0, 1, 2, 3],
+  e: [`Kepala desa dipilih langsung oleh warga desa.`, `Lurah memimpin kelurahan dan berstatus PNS.`, `Camat memimpin kecamatan.`, `Sekretaris desa membantu kepala desa dalam urusan administrasi.`] });
+S({ t: 'jd', q: `Pasangkan setiap tugas dengan lembaga atau kelompok di desa yang tepat!`,
+  left: [`Mengawasi kinerja kepala desa`, `Mengelola usaha milik desa`, `Wadah kegiatan pemuda desa`, `Kelompok beberapa keluarga yang dipimpin ketua`],
+  right: [`BUMDes`, `Rukun Tetangga (RT)`, `Karang Taruna`, `BPD`], key: [3, 0, 2, 1],
+  e: [`BPD mengawasi kinerja kepala desa.`, `BUMDes mengelola usaha milik desa.`, `Karang Taruna adalah wadah kegiatan pemuda.`, `Rukun Tetangga (RT) adalah kelompok beberapa keluarga yang dipimpin seorang ketua.`] });
+S({ t: 'jd', q: `Pasangkan setiap pernyataan tentang kelurahan dengan jawaban yang tepat!`,
+  left: [`Pemimpin kelurahan`, `Pembantu lurah dalam urusan administrasi`, `Sumber dana utama kelurahan`, `Wilayah yang membawahi kelurahan`],
+  right: [`Kecamatan`, `Lurah`, `Sekretaris Kelurahan`, `APBD`, `BUMDes`], key: [1, 2, 3, 0],
+  e: [`Kelurahan dipimpin oleh lurah.`, `Lurah dibantu oleh sekretaris kelurahan dalam urusan administrasi.`, `Dana kelurahan bersumber dari APBD.`, `Kelurahan berada di bawah kecamatan.`, `BUMDes adalah badan usaha milik desa, bukan kelurahan.`] });
+
+/* ===== D. PILIHAN GANDA KOMPLEKS (31-35) ===== */
+S({ t: 'pk', q: `Pilih TIGA contoh hak anak di rumah!`,
+  o: [{ x: `Mendapat kasih sayang dari orang tua`, ok: 1 }, { x: `Mendapat makanan yang bergizi`, ok: 1 }, { x: `Mendapat perlindungan dari kekerasan`, ok: 1 }, { x: `Mencuci piring setelah makan`, ok: 0 }],
+  e: [`Hak anak di rumah: kasih sayang, makanan bergizi, dan perlindungan.`, `Mencuci piring adalah contoh kewajiban anak, bukan hak.`] });
+S({ t: 'pk', q: `Pilih TIGA contoh aturan tertulis yang berlaku di masyarakat!`,
+  o: [{ x: `Peraturan Desa tentang kerja bakti`, ok: 1 }, { x: `Rambu-rambu lalu lintas`, ok: 1 }, { x: `Peraturan daerah tentang larangan membuang sampah sembarangan`, ok: 1 }, { x: `Kebiasaan bersalaman saat bertemu`, ok: 0 }],
+  e: [`Aturan tertulis dibuat resmi dan dituliskan: peraturan desa, rambu lalu lintas, dan peraturan daerah.`, `Bersalaman adalah kebiasaan, termasuk aturan tidak tertulis.`] });
+S({ t: 'pk', q: `Perhatikan gambar berikut. Pilih TIGA gambar alat musik tradisional Indonesia!`,
+  o: [{ x: `[[angklung]]`, ok: 1 }, { x: `[[sasando]]`, ok: 1 }, { x: `[[tifa]]`, ok: 1 }, { x: `[[gitar]]`, ok: 0 }],
+  e: [`Angklung (Jawa Barat), sasando (Nusa Tenggara Timur), dan tifa (Maluku dan Papua) adalah alat musik tradisional Indonesia.`, `Gitar listrik adalah alat musik modern.`] });
+S({ t: 'pk', q: `Pilih TIGA perilaku yang menunjukkan kewajiban murid di sekolah!`,
+  o: [{ x: `Mengikuti upacara bendera dengan tertib`, ok: 1 }, { x: `Mengerjakan tugas dari guru`, ok: 1 }, { x: `Menjaga kebersihan kelas`, ok: 1 }, { x: `Meminta teman mengerjakan PR`, ok: 0 }],
+  e: [`Kewajiban murid: mengikuti upacara dengan tertib, mengerjakan tugas, dan menjaga kebersihan kelas.`, `Meminta teman mengerjakan PR adalah perbuatan tidak jujur dan melanggar kewajiban belajar.`] });
+S({ t: 'pk', q: `Perhatikan gambar berikut. Pilih TIGA gambar lingkungan buatan!`,
+  o: [{ x: `[[jembatan]]`, ok: 1 }, { x: `[[bendungan]]`, ok: 1 }, { x: `[[gedung]]`, ok: 1 }, { x: `[[gunung]]`, ok: 0 }],
+  e: [`Jembatan, bendungan, dan gedung sekolah dibuat oleh manusia, jadi termasuk lingkungan buatan.`, `Gunung terbentuk secara alami, jadi termasuk lingkungan alami.`] });
+
+/* ===== E. ISIAN SINGKAT (36-45) ===== */
+S({ t: 'is', q: `BPD adalah singkatan dari Badan .... Desa.`, hint: `Isi dengan satu kata.`, parts: [{ mode: 'text', ans: ['permusyawaratan'], show: 'Permusyawaratan' }],
+  e: [`BPD adalah singkatan dari Badan Permusyawaratan Desa.`, `Lembaga ini menampung aspirasi warga dan mengawasi kepala desa.`] });
+S({ t: 'is', q: `Norma tidak tertulis bersumber dari adat istiadat dan .... yang sudah berlangsung lama di masyarakat.`, hint: `Isi dengan satu kata.`, parts: [{ mode: 'text', ans: ['kebiasaan', 'tradisi'], show: 'kebiasaan' }],
+  e: [`Norma tidak tertulis tidak dituliskan dalam dokumen.`, `Norma ini muncul dari adat istiadat dan kebiasaan yang dilakukan masyarakat sejak lama.`] });
+S({ t: 'is', q: `Perairan laut yang sempit dan menghubungkan dua laut serta memisahkan dua pulau disebut ....`, parts: [{ mode: 'text', ans: ['selat'], show: 'selat' }],
+  e: [`Selat adalah perairan sempit di antara dua pulau.`, `Contohnya Selat Sunda, antara Pulau Jawa dan Pulau Sumatera.`] });
+S({ t: 'is', q: `Dana utama untuk kegiatan pemerintahan kelurahan berasal dari anggaran daerah yang disingkat ....`, hint: `Tulis singkatannya (empat huruf).`, parts: [{ mode: 'text', ans: ['apbd', 'anggaran pendapatan dan belanja daerah'], show: 'APBD' }],
+  e: [`Kelurahan tidak mengelola dana sendiri seperti desa.`, `Dana kelurahan berasal dari APBD, yaitu Anggaran Pendapatan dan Belanja Daerah.`] });
+S({ t: 'is', q: `Pegawai negeri sipil yang bertugas memimpin kelurahan dan membantu menyelesaikan masalah warga disebut ....`, parts: [{ mode: 'text', ans: ['lurah', 'kepala kelurahan'], show: 'Lurah' }],
+  e: [`Lurah adalah PNS yang memimpin kelurahan.`, `Tugas lurah antara lain melayani warga dan membantu menyelesaikan masalah warga.`] });
+S({ t: 'is', q: `Senjata tradisional dari Jawa Barat yang bilahnya melengkung, runcing, dan berlubang kecil bernama ....`, parts: [{ mode: 'text', ans: ['kujang'], show: 'Kujang' }],
+  e: [`Kujang adalah senjata tradisional khas Jawa Barat.`, `Bentuknya melengkung dan runcing, dan biasanya bilahnya memiliki lubang kecil.`] });
+S({ t: 'is', q: `Perhatikan gambar mahkota pada pakaian adat berikut. Mahkota bernama siger ini adalah ciri pakaian adat dari provinsi ....`, fig: { t: 'icon', k: 'siger' }, parts: [{ mode: 'text', ans: ['lampung'], show: 'Lampung' }],
+  e: [`Siger adalah mahkota emas bertingkat dengan ujung runcing berundak.`, `Siger dikenakan pada pakaian adat Lampung, bersama kain tapis yang disulam benang emas.`] });
+S({ t: 'is', q: `Narasi: Anak-anak di Desa Mawar selalu menunduk dan menyapa dengan bahasa yang halus ketika berpapasan dengan orang yang lebih tua. Perilaku itu mencerminkan ketaatan terhadap norma ....`, hint: `Isi dengan satu atau dua kata.`, parts: [{ mode: 'text', ans: ['kesopanan', 'norma kesopanan', 'sopan santun'], show: 'kesopanan' }],
+  e: [`Menunduk dan berbahasa halus kepada orang yang lebih tua adalah tata cara bersikap yang baik.`, `Norma yang mengatur sikap sopan dalam pergaulan disebut norma kesopanan.`] });
+S({ t: 'is', q: `Rumah adat suku Dayak di Kalimantan yang berbentuk panggung memanjang dan dihuni banyak keluarga bernama Rumah ....`, parts: [{ mode: 'text', ans: ['betang', 'rumah betang', 'rumah panjang', 'panjang'], show: 'Betang' }],
+  e: [`Rumah Betang adalah rumah adat suku Dayak.`, `Bentuknya panggung dan memanjang, dihuni banyak keluarga yang hidup rukun.`] });
+S({ t: 'is', q: `Lagu daerah "Bungong Jeumpa" menceritakan keindahan bunga jeumpa yang harum dan dicintai penduduk. Lagu ini berasal dari provinsi ....`, parts: [{ mode: 'text', ans: ['aceh', 'nanggroe aceh darussalam', 'nad'], show: 'Aceh' }],
+  e: [`"Bungong Jeumpa" artinya bunga cempaka dalam bahasa Aceh.`, `Lagu ini berasal dari Provinsi Aceh.`] });
+
+/* ===== F. URAIAN (46-50) ===== */
+S({ t: 'ur', q: `Desa dan kelurahan sama-sama bagian dari wilayah NKRI, tetapi keduanya berbeda. Tuliskan perbedaannya dari (a) cara pemimpin desa didapatkan, (b) status pemimpin kelurahan, (c) sumber anggaran desa, dan (d) sumber anggaran kelurahan!`,
+  parts: [
+    { lab: `(a) Pemimpin desa (kepala desa)`, mode: 'kw', long: 1, kw: [['dipilih', 'pemilihan', 'memilih', 'pilkades']], no: ['tidak dipilih', 'bukan dipilih', 'tidak melalui pemilihan'], show: 'Kepala desa dipilih langsung oleh warga' },
+    { lab: `(b) Pemimpin kelurahan (lurah)`, mode: 'kw', long: 1, kw: [['pns', 'pegawai negeri', 'diangkat', 'ditunjuk', 'asn', 'aparatur sipil']], no: ['bukan pns', 'bukan pegawai negeri', 'tidak diangkat'], show: 'Lurah adalah PNS yang diangkat pemerintah' },
+    { lab: `(c) Sumber anggaran desa`, mode: 'kw', long: 1, kw: [['apbdes', 'dana desa', 'apbn', 'alokasi dana desa', 'add', 'pendapatan asli desa', 'pendapatan desa', 'desa sendiri']], show: 'Dana desa (APBN), alokasi dana desa, dan pendapatan desa (APBDes)' },
+    { lab: `(d) Sumber anggaran kelurahan`, mode: 'kw', long: 1, kw: [['apbd', 'anggaran pendapatan dan belanja daerah', 'pemerintah daerah', 'pemerintah kabupaten', 'pemerintah kota']], show: 'APBD (anggaran pemerintah kabupaten/kota)' }
+  ],
+  e: [`Pemimpin desa adalah kepala desa yang dipilih langsung oleh warga.`, `Pemimpin kelurahan adalah lurah, seorang PNS yang diangkat oleh bupati atau wali kota.`, `Anggaran desa berasal dari dana desa (APBN), alokasi dana desa, dan pendapatan desa sendiri (APBDes).`, `Anggaran kelurahan berasal dari APBD.`] });
+S({ t: 'ur', q: `Mengapa hak dan kewajiban harus dilaksanakan dengan seimbang? Jelaskan alasanmu!`, hint: `Tulis alasanmu dalam satu atau dua kalimat.`,
+  parts: [{ lab: `Alasanmu`, mode: 'kw', long: 1, kw: [['rukun', 'tertib', 'adil', 'damai', 'harmonis', 'tidak merugikan', 'tidak dirugikan', 'saling menghormati', 'saling menghargai', 'nyaman', 'aman', 'tenteram', 'tentram', 'seimbang', 'berat sebelah', 'kacau', 'bertanggung jawab', 'tanggung jawab']], show: 'Agar hidup rukun, tertib, dan adil, sehingga tidak ada pihak yang dirugikan' }],
+  e: [`Hak adalah sesuatu yang kita terima, kewajiban adalah sesuatu yang harus kita lakukan.`, `Jika hanya menuntut hak tanpa melakukan kewajiban, orang lain dapat dirugikan.`, `Bila keduanya seimbang, kehidupan menjadi rukun, tertib, dan adil.`, `Contoh jawaban: "Agar hidup rukun dan tertib karena tidak ada yang dirugikan."`] });
+S({ t: 'ur', q: `Andi terlambat 20 menit datang ke sekolah karena membantu ibunya berjualan. Menurutmu, apakah Andi melanggar tata tertib sekolah? Jelaskan, lalu tuliskan saran untuk Andi!`,
+  parts: [
+    { lab: `Jawabanmu dan alasannya`, mode: 'kw', long: 1, kw: [['ya', 'melanggar', 'terlambat', 'salah', 'tidak disiplin', 'aturan']], no: ['tidak melanggar', 'tidak salah', 'bukan pelanggaran', 'tidak ada yang dilanggar'], show: 'Ya, Andi melanggar tata tertib karena terlambat, tetapi alasannya baik dan patut dipahami' },
+    { lab: `Saran untuk Andi`, mode: 'kw', long: 1, kw: [['izin', 'pamit', 'berangkat lebih awal', 'berangkat lebih pagi', 'lebih awal', 'lebih pagi', 'memberitahu', 'memberi tahu', 'menjelaskan', 'minta maaf', 'meminta maaf', 'mengatur waktu', 'bicara', 'surat', 'melapor', 'lapor', 'orang tua', 'guru', 'disiplin']], show: 'Memberi tahu guru, berangkat lebih awal, dan mengatur waktu' }
+  ],
+  e: [`Tata tertib sekolah adalah aturan tertulis, termasuk jam masuk. Terlambat berarti melanggar tata tertib.`, `Namun alasan Andi, yaitu membantu ibu, adalah niat baik sehingga guru perlu mendengar penjelasannya.`, `Saran untuk Andi: memberi tahu atau meminta izin kepada guru, mengatur waktu, dan berangkat lebih awal.`] });
+S({ t: 'ur', q: `Pameran budaya di sekolah hanya menampilkan tarian dari satu daerah saja. Kamu diminta mengusulkan tiga tarian daerah yang berbeda. Tuliskan nama tarian beserta provinsinya!`, hint: `Contoh penulisan: Tari Pendet, Bali.`,
+  distinct: 1,
+  parts: [
+    { lab: `Tarian 1 dan provinsinya`, mode: 'tari', show: 'Tari Saman, Aceh' },
+    { lab: `Tarian 2 dan provinsinya`, mode: 'tari', show: 'Tari Piring, Sumatera Barat' },
+    { lab: `Tarian 3 dan provinsinya`, mode: 'tari', show: 'Tari Kecak, Bali' }
+  ],
+  e: [`Tarian daerah menunjukkan keberagaman budaya Indonesia.`, `Contoh yang benar: Tari Saman (Aceh), Tari Piring (Sumatera Barat), Tari Kecak atau Tari Pendet (Bali), Tari Jaipong (Jawa Barat), Tari Gambyong (Jawa Tengah), Tari Reog (Jawa Timur), Tari Tor-Tor (Sumatera Utara), dan Tari Pakarena (Sulawesi Selatan).`, `Ketiga tarian harus berbeda dan provinsinya harus sesuai.`] });
+S({ t: 'ur', q: `Pemerintah membangun sebuah bendungan di suatu daerah. (a) Apa tujuan pembangunan bendungan itu? (b) Sebutkan satu manfaatnya bagi manusia!`,
+  parts: [
+    { lab: `(a) Tujuan pembangunan bendungan`, mode: 'kw', long: 1, kw: [['air', 'mengairi', 'irigasi', 'menampung', 'banjir', 'listrik', 'pembangkit', 'kemarau', 'cadangan', 'kebutuhan']], show: 'Menampung air agar kebutuhan air tercukupi dan banjir terkendali' },
+    { lab: `(b) Satu manfaat bagi manusia`, mode: 'kw', long: 1, kw: [['air', 'mengairi', 'irigasi', 'sawah', 'banjir', 'listrik', 'pembangkit', 'ikan', 'wisata', 'kemarau', 'minum', 'membantu', 'memudahkan', 'berguna']], show: 'Mengairi sawah, mencegah banjir, atau menghasilkan listrik' }
+  ],
+  e: [`Bendungan adalah lingkungan buatan yang dibuat manusia.`, `Tujuannya menampung air, mengendalikan banjir, dan menjaga ketersediaan air.`, `Manfaatnya antara lain mengairi sawah, menyediakan air bersih, mencegah banjir, dan menghasilkan listrik.`] });
+
+</script>
+<script>
+(function () {
+  'use strict';
+  var LS = 'asas-pancasila4-v1';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var TY = {
+    pg: { n: 'Pilihan Ganda', max: 1, wrong: 0, v: 'var(--c-pg)', pts: 'Benar skor 1' },
+    bs: { n: 'Benar / Salah', max: 1, wrong: 0, v: 'var(--c-bs)', pts: 'Benar skor 1' },
+    jd: { n: 'Menjodohkan', max: 1, wrong: 0, v: 'var(--c-jd)', pts: 'Semua pasangan benar: skor 1' },
+    pk: { n: 'Pilihan Ganda Kompleks', max: 1, wrong: 0, v: 'var(--c-pk)', pts: 'Semua pilihan tepat: skor 1' },
+    is: { n: 'Isian Singkat', max: 2, wrong: 0, v: 'var(--c-is)', pts: 'Benar skor 2' },
+    ur: { n: 'Uraian', max: 3, wrong: 1, v: 'var(--c-ur)', pts: 'Benar skor 3 · salah skor 1' }
+  };
+  var SEC = [
+    { k: 'A', t: 'pg', from: 0, to: 20 }, { k: 'B', t: 'bs', from: 20, to: 25 }, { k: 'C', t: 'jd', from: 25, to: 30 },
+    { k: 'D', t: 'pk', from: 30, to: 35 }, { k: 'E', t: 'is', from: 35, to: 45 }, { k: 'F', t: 'ur', from: 45, to: 50 }
+  ];
+  var N = SOAL.length;
+  var MAXSKOR = 0;
+  SOAL.forEach(function (q) { MAXSKOR += TY[q.t].max; });
+  var PRAISE = [
+    'Hebat sekali! Jawabanmu tepat.', 'Keren! Kamu bangga jadi anak Indonesia.', 'Luar biasa! Pertahankan ya.',
+    'Mantap! Kamu paham keragaman budaya kita.', 'Tepat sekali! Kamu pantas diacungi jempol.',
+    'Bagus! Kamu teliti dan cerdas.', 'Pintar! Ayo lanjut ke soal berikutnya.',
+    'Benar! Kerja kerasmu terbayar.', 'Wow, jitu! Kamu pelajar Pancasila yang hebat.', 'Sempurna! Kamu memahami materinya dengan baik.'
+  ];
+
+  /* ---------- acak posisi jawaban pilihan ganda (seed tetap, merata) ---------- */
+  function rng(seed) {
+    return function () {
+      seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+      var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function shuffle(a, r) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  (function () {
+    var r = rng(20261128), bag = [];
+    SOAL.forEach(function (q, i) {
+      q.id = i;
+      if (q.t !== 'pg') { return; }
+      if (!bag.length) { bag = shuffle([0, 1, 2, 3], r); }
+      var p = bag.pop(), w = shuffle(q.w.slice(), r), wi = 0;
+      q.opts = [];
+      for (var k = 0; k < 4; k++) { q.opts.push(k === p ? q.c : w[wi++]); }
+      q.ci = p;
+    });
+  })();
+
+  /* ---------- pemeriksa jawaban isian ---------- */
+  function norm(x) {
+    return String(x || '').toLowerCase().replace(/[‐-―]/g, '-').replace(/[.,;:!?"'()]+/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function has(t, w) {
+    w = norm(w);
+    if (w.length <= 3) { return (' ' + t + ' ').indexOf(' ' + w + ' ') > -1; }
+    return t.indexOf(w) > -1;
+  }
+  var DANCE = {
+    saman: ['aceh'], piring: ['sumatera barat', 'sumbar'], kecak: ['bali'], pendet: ['bali'], legong: ['bali'], barong: ['bali'],
+    jaipong: ['jawa barat', 'jabar'], merak: ['jawa barat', 'jabar'], gambyong: ['jawa tengah', 'jateng', 'surakarta', 'solo'], serimpi: ['yogyakarta', 'jawa tengah', 'jogja', 'diy'],
+    reog: ['jawa timur', 'jatim', 'ponorogo'], gandrung: ['jawa timur', 'jatim', 'banyuwangi'], jaranan: ['jawa timur', 'jatim'],
+    'tor-tor': ['sumatera utara', 'sumut'], pakarena: ['sulawesi selatan', 'sulsel'], cakalele: ['maluku'], lenso: ['maluku'],
+    yospan: ['papua'], zapin: ['riau', 'kepulauan riau', 'kepri'], 'gending sriwijaya': ['sumatera selatan', 'sumsel'],
+    'tari topeng': ['cirebon', 'jawa barat', 'jabar', 'betawi', 'jakarta'], sigeh: ['lampung'], bedhaya: ['jawa tengah', 'yogyakarta', 'jateng'],
+    kancet: ['kalimantan timur', 'kaltim'], hudoq: ['kalimantan timur', 'kaltim'], 'tari perang': ['papua', 'nias', 'sumatera utara'], randai: ['sumatera barat', 'sumbar'], remo: ['jawa timur', 'jatim']
+  };
+  function danceKey(val) {
+    var t = norm(val).replace(/tor tor|tortor/g, 'tor-tor');
+    for (var k in DANCE) {
+      if (has(t, k) && DANCE[k].some(function (p) { return has(t, p); })) { return k; }
+    }
+    return null;
+  }
+  function partOK(p, val) {
+    val = String(val || '').trim();
+    if (!val) { return false; }
+    if (p.mode === 'tari') { return !!danceKey(val); }
+    var t = norm(val);
+    if (p.mode === 'kw') {
+      if ((p.no || []).some(function (n) { return has(t, n); })) { return false; }
+      return p.kw.every(function (grp) { return grp.some(function (w) { return has(t, w); }); });
+    }
+    return p.ans.some(function (a) { return norm(a) === t; });
+  }
+  function partsOK(q, vals) {
+    var seen = {};
+    return q.parts.map(function (p, i) {
+      var ok = partOK(p, vals[i]);
+      if (ok && q.distinct) { var k = danceKey(vals[i]); if (seen[k]) { return false; } seen[k] = 1; }
+      return ok;
+    });
+  }
+
+  /* ---------- state ---------- */
+  var st = load(), pos = 0;
+  function load() {
+    try {
+      var j = JSON.parse(localStorage.getItem(LS) || '{}');
+      if (j && typeof j === 'object') { return { name: typeof j.name === 'string' ? j.name : '', ans: (j.ans && typeof j.ans === 'object') ? j.ans : {} }; }
+    } catch (e) { }
+    return { name: '', ans: {} };
+  }
+  function save() { try { localStorage.setItem(LS, JSON.stringify(st)); } catch (e) { } }
+  function rec(i) { return st.ans[i]; }
+  function nDone() { var c = 0; for (var i = 0; i < N; i++) { if (st.ans[i]) { c++; } } return c; }
+  function total() { var s = 0; for (var i = 0; i < N; i++) { if (st.ans[i]) { s += st.ans[i].s; } } return s; }
+  function fmt(n) { return String(Number(n.toFixed(2))).replace('.', ','); }
+
+  /* ---------- helpers ---------- */
+  var $ = function (s) { return document.querySelector(s); };
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) { e.className = cls; } if (txt !== undefined) { e.textContent = txt; } return e; }
+  function secOf(i) { for (var k = 0; k < SEC.length; k++) { if (i >= SEC[k].from && i < SEC[k].to) { return SEC[k]; } } return SEC[0]; }
+  function show(which) {
+    ['sStart', 'sQuiz', 'sResult'].forEach(function (id) { $('#' + id).hidden = (id !== which); });
+    var inQ = which !== 'sStart';
+    $('#scorePill').hidden = !inQ; $('#navBtn').hidden = !inQ;
+    window.scrollTo(0, 0);
+  }
+  function setAccent(v) { document.documentElement.style.setProperty('--accent', v); }
+
+  /* ---------- latar: ikon budaya melayang, bendera, ikon orbit ---------- */
+  (function bg() {
+    var stage = $('#stage'), small = window.innerWidth < 640, keys = Object.keys(ICONS), i;
+    var seed = 7; function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+    var n = small ? 9 : 16;
+    for (i = 0; i < n; i++) {
+      var f = el('div', 'fl'), s = 40 + Math.round(rnd() * 44), d = 22 + rnd() * 18;
+      f.style.cssText = '--x:' + Math.round(rnd() * 92) + '%;--s:' + s + 'px;--d:' + d.toFixed(1) + 's;--dl:-' + (rnd() * d).toFixed(1) + 's;--sw:' + (3 + rnd() * 3).toFixed(1) + 's;--ty:' + Math.round(rnd() * 90) + '%';
+      f.innerHTML = icoSVG(keys[i % keys.length], '', '').replace(' role="img" aria-label=""', ' aria-hidden="true"');
+      stage.appendChild(f);
+    }
+    var fl = $('#flags'), nf = small ? 16 : 30;
+    for (i = 0; i < nf; i++) { var b = document.createElement('i'); b.style.setProperty('--dl', '-' + (rnd() * 2.6).toFixed(2) + 's'); fl.appendChild(b); }
+    $('#brandIco').innerHTML = ICONS.gadang.svg;
+    var ring = $('#orbitRing'), ok = ['gadang', 'angklung', 'honai', 'sasando', 'joglo', 'tifa', 'tongkonan', 'siger'];
+    ok.forEach(function (k, j) {
+      var o = el('div', 'ob'); o.style.setProperty('--a', (j * 45) + 'deg');
+      o.innerHTML = '<span>' + icoSVG(k, '', '').replace(' role="img" aria-label=""', ' aria-hidden="true"') + '</span>';
+      ring.appendChild(o);
+    });
+  })();
+  function react(ok) {
+    if (reduce) { return; }
+    var sp = $('#space'), c = ok ? 'cheer' : 'shake';
+    sp.classList.remove('cheer', 'shake'); void sp.offsetWidth; sp.classList.add(c);
+    setTimeout(function () { sp.classList.remove(c); }, ok ? 1400 : 600);
+  }
+
+  /* ---------- gambar dan ikon ---------- */
+  function icoSVG(k, cls, label) {
+    var I = ICONS[k]; if (!I) { return ''; }
+    return '<svg class="ico ' + (cls || '') + '" viewBox="0 0 64 64" role="img" aria-label="' + (label || I.alt) + '">' + I.svg + '</svg>';
+  }
+  function isIcon(t) { return /^\[\[\w+\]\]$/.test(t); }
+  function hasIcon(arr) { return arr.some(isIcon); }
+  function plain(t) { return isIcon(t) ? ICONS[t.slice(2, -2)].alt : t; }
+  function optNode(t) {
+    var n = el('span', 'otext');
+    if (isIcon(t)) { n.innerHTML = icoSVG(t.slice(2, -2), '', 'Gambar ' + ICONS[t.slice(2, -2)].alt.toLowerCase().replace(/^./, function (c) { return c; })); n.firstChild.setAttribute('aria-label', 'Gambar'); }
+    else { n.textContent = t; }
+    return n;
+  }
+  function figHTML(f) {
+    if (!f) { return ''; }
+    if (f.t === 'icon') { return icoSVG(f.k, 'fig', 'Gambar untuk soal ini'); }
+    return '';
+  }
+
+  /* ---------- menu utama ---------- */
+  function renderRules() {
+    var t = $('#rules'), h = '<thead><tr><th scope="col">Bagian</th><th scope="col">Soal</th><th scope="col">Jumlah</th><th scope="col">Skor per soal</th><th scope="col">Skor maks.</th></tr></thead><tbody>';
+    SEC.forEach(function (s) {
+      var n = s.to - s.from, T = TY[s.t];
+      h += '<tr><th scope="row"><span class="dot" style="--c:' + T.v + '"></span>' + s.k + '. ' + T.n + '</th><td>' + (s.from + 1) + '–' + s.to + '</td><td>' + n + '</td><td>' + (s.t === 'ur' ? '3 (salah 1)' : T.max) + '</td><td>' + n * T.max + '</td></tr>';
+    });
+    h += '</tbody><tfoot><tr><td colspan="2">Total</td><td>' + N + '</td><td></td><td>' + MAXSKOR + '</td></tr></tfoot>';
+    t.innerHTML = h;
+  }
+  function home() {
+    closeNav(); setAccent('var(--c-pg)');
+    $('#nama').value = st.name || '';
+    var d = nDone(), row = $('#resumeRow');
+    row.hidden = !(d > 0 && st.name);
+    if (!row.hidden) { $('#resumeNote').textContent = 'Tersimpan: ' + st.name + ', ' + d + ' dari ' + N + ' soal terjawab.'; }
+    $('#startBtn').textContent = d > 0 && st.name ? 'Lanjutkan latihan' : 'Mulai latihan';
+    $('#nameErr').textContent = ''; newArmed = false; $('#newBtn').textContent = 'Mulai baru';
+    show('sStart');
+  }
+  var newArmed = false;
+  function begin() {
+    var name = $('#nama').value.replace(/\s+/g, ' ').trim();
+    if (!name) { $('#nameErr').textContent = 'Tulis namamu dulu ya, lalu tekan Mulai.'; $('#nama').focus(); return; }
+    if (st.name && st.name.toLowerCase() !== name.toLowerCase() && nDone() > 0) { st = { name: name, ans: {} }; }
+    st.name = name; save();
+    pos = 0;
+    for (var i = 0; i < N; i++) { if (!st.ans[i]) { pos = i; break; } }
+    if (nDone() === N) { showResult(); return; }
+    show('sQuiz'); renderQ();
+  }
+
+  /* ---------- tampilan soal ---------- */
+  var LET = ['A', 'B', 'C', 'D'];
+  function updateTop() {
+    var d = nDone();
+    $('#scoreNum').textContent = total();
+    $('#barFill').style.width = (d / N * 100) + '%';
+    $('#barWrap').setAttribute('aria-valuenow', Math.round(d / N * 100));
+  }
+  function renderQ() {
+    var q = SOAL[pos], sec = secOf(pos), T = TY[q.t], r = rec(pos);
+    $('#sQuiz').setAttribute('data-t', q.t); setAccent(T.v);
+    $('#chip').textContent = 'Bagian ' + sec.k + ' · ' + T.n;
+    $('#count').textContent = 'Soal ' + (pos + 1) + ' dari ' + N;
+    $('#who').textContent = st.name;
+    $('#pts').textContent = T.pts;
+    $('#qtext').textContent = q.q;
+    $('#fig').innerHTML = figHTML(q.fig);
+    updateTop();
+    var area = $('#area'); area.textContent = ''; $('#fb').textContent = '';
+    if (q.t === 'pg') { buildPG(q, area); }
+    else if (q.t === 'bs') { buildBS(q, area); }
+    else if (q.t === 'jd') { buildJD(q, area); }
+    else if (q.t === 'pk') { buildPK(q, area); }
+    else { buildParts(q, area); }
+    if (r) { lock(q, r, false); }
+    $('#prev').disabled = pos === 0;
+    var nx = $('#next'); nx.textContent = pos === N - 1 ? 'Lihat skor' : 'Berikutnya ›';
+    nx.classList.toggle('primary', !!r);
+  }
+  function checkBtn(onclick) {
+    var row = el('div', 'checkrow'), b = el('button', 'btn primary', 'Periksa jawaban'); b.type = 'button'; b.id = 'checkBtn';
+    b.addEventListener('click', onclick); row.appendChild(b);
+    var msg = el('span', 'err', ''); msg.id = 'chkMsg'; msg.setAttribute('role', 'alert'); row.appendChild(msg);
+    return row;
+  }
+  function buildPG(q, area) {
+    var ol = el('ol', 'opts' + (hasIcon(q.opts) ? ' grid' : '')); ol.setAttribute('aria-label', 'Pilihan jawaban');
+    q.opts.forEach(function (t, i) {
+      var li = document.createElement('li'), b = el('button', 'opt'); b.type = 'button';
+      b.appendChild(el('span', 'hex', LET[i])); b.appendChild(optNode(t)); b.appendChild(el('span', 'mark', ''));
+      b.addEventListener('click', function (ev) { submit(i, ev); });
+      li.appendChild(b); ol.appendChild(li);
+    });
+    area.appendChild(ol);
+  }
+  function buildBS(q, area) {
+    var box = el('div', 'bs');
+    [[true, 'Benar'], [false, 'Salah']].forEach(function (x) {
+      var b = el('button', 'opt'); b.type = 'button';
+      b.appendChild(el('span', 'otext', x[1])); b.appendChild(el('span', 'mark', ''));
+      b.style.justifyContent = 'center';
+      b.addEventListener('click', function (ev) { submit(x[0], ev); });
+      box.appendChild(b);
+    });
+    area.appendChild(box);
+  }
+  function buildJD(q, area) {
+    var ul = el('ul', 'pairs');
+    q.left.forEach(function (lt, i) {
+      var li = el('li', 'pair'), l = el('span', 'l', lt), sel = document.createElement('select');
+      sel.className = 'sel'; sel.id = 'jd' + i; sel.setAttribute('aria-label', 'Pasangan untuk ' + lt);
+      var o0 = el('option', '', '— pilih —'); o0.value = '-1'; sel.appendChild(o0);
+      q.right.forEach(function (rt, k) { var o = el('option', '', rt); o.value = String(k); sel.appendChild(o); });
+      li.appendChild(l); li.appendChild(sel); ul.appendChild(li);
+    });
+    area.appendChild(ul);
+    area.appendChild(checkBtn(function (ev) {
+      var v = q.left.map(function (_, i) { return Number($('#jd' + i).value); });
+      if (v.some(function (x) { return x < 0; })) { $('#chkMsg').textContent = 'Pilih pasangan untuk semua baris dulu ya.'; return; }
+      submit(v, ev);
+    }));
+  }
+  function buildPK(q, area) {
+    var ol = el('ol', 'opts' + (hasIcon(q.o.map(function (o) { return o.x; })) ? ' grid' : '')); ol.setAttribute('aria-label', 'Pilihan jawaban, boleh lebih dari satu');
+    q.o.forEach(function (o, i) {
+      var li = document.createElement('li'), b = el('button', 'opt'); b.type = 'button'; b.setAttribute('aria-pressed', 'false'); b.dataset.i = i;
+      var chk = el('span', 'chk', ''); b.appendChild(chk); b.appendChild(optNode(o.x)); b.appendChild(el('span', 'mark', ''));
+      b.addEventListener('click', function () { var on = b.classList.toggle('on'); b.setAttribute('aria-pressed', on); chk.textContent = on ? '✓' : ''; $('#chkMsg').textContent = ''; });
+      li.appendChild(b); ol.appendChild(li);
+    });
+    area.appendChild(ol);
+    area.appendChild(checkBtn(function (ev) {
+      var v = q.o.map(function (_, i) { return document.querySelector('#area .opt[data-i="' + i + '"]').classList.contains('on'); });
+      if (!v.some(Boolean)) { $('#chkMsg').textContent = 'Pilih minimal satu jawaban dulu ya.'; return; }
+      submit(v, ev);
+    }));
+  }
+  function buildParts(q, area) {
+    var wrap = el('div', 'parts');
+    q.parts.forEach(function (p, i) {
+      var d = el('div', 'part');
+      if (p.lab) { var lb = el('label', '', p.lab); lb.htmlFor = 'pt' + i; d.appendChild(lb); }
+      var inp = document.createElement(p.long ? 'textarea' : 'input'); if (!p.long) { inp.type = 'text'; } inp.className = 'inp'; inp.id = 'pt' + i; inp.autocomplete = 'off';
+      inp.setAttribute('autocapitalize', 'sentences');
+      inp.setAttribute('aria-label', p.lab || 'Jawabanmu'); inp.placeholder = 'Ketik jawabanmu';
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !p.long) { e.preventDefault(); $('#checkBtn').click(); } });
+      d.appendChild(inp); wrap.appendChild(d);
+    });
+    area.appendChild(wrap);
+    if (q.hint) { area.appendChild(el('p', 'hint', q.hint)); }
+    area.appendChild(checkBtn(function (ev) {
+      var vals = q.parts.map(function (_, i) { return $('#pt' + i).value.trim(); });
+      if (vals.some(function (x) { return !x; })) { $('#chkMsg').textContent = 'Isi semua jawaban dulu ya.'; return; }
+      submit({ p: vals }, ev);
+    }));
+  }
+
+  /* ---------- menilai ---------- */
+  function grade(q, v) {
+    var ok = false;
+    if (q.t === 'pg') { ok = v === q.ci; }
+    else if (q.t === 'bs') { ok = v === q.k; }
+    else if (q.t === 'jd') { ok = q.key.every(function (k, i) { return v[i] === k; }); }
+    else if (q.t === 'pk') { ok = q.o.every(function (o, i) { return !!v[i] === !!o.ok; }); }
+    else { ok = partsOK(q, v.p).every(Boolean); }
+    var T = TY[q.t];
+    return { v: v, ok: ok, s: ok ? T.max : T.wrong };
+  }
+  function submit(v, ev) {
+    var q = SOAL[pos];
+    if (rec(pos)) { return; }
+    var r = grade(q, v); st.ans[pos] = r; save();
+    lock(q, r, true);
+    updateTop(); $('#next').classList.add('primary');
+    if (r.ok) {
+      var pill = $('#scorePill'); pill.classList.remove('bump'); void pill.offsetWidth; pill.classList.add('bump');
+      var b = ev && ev.target && ev.target.getBoundingClientRect ? ev.target.getBoundingClientRect() : { left: innerWidth / 2, top: innerHeight / 2, width: 0, height: 0 };
+      burst(b.left + Math.min(b.width, 240) / 2, b.top + b.height / 2);
+    }
+    react(r.ok);
+    var fb = $('#fb');
+    setTimeout(function () { try { fb.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' }); } catch (e) { } }, 60);
+  }
+  function correctText(q) {
+    if (q.t === 'pg') { return LET[q.ci] + '. ' + plain(q.opts[q.ci]); }
+    if (q.t === 'bs') { return q.k ? 'Benar' : 'Salah'; }
+    if (q.t === 'jd') { return q.left.map(function (l, i) { return l + ' → ' + q.right[q.key[i]]; }).join('; '); }
+    if (q.t === 'pk') { return q.o.filter(function (o) { return o.ok; }).map(function (o) { return plain(o.x); }).join(' | '); }
+    return q.parts.map(function (p) { return (p.lab ? p.lab + ': ' : '') + p.show; }).join('; ');
+  }
+  function lock(q, r, fresh) {
+    var area = $('#area'), T = TY[q.t], i;
+    var cls = function (e, c) { e.classList.add(c); if (!fresh) { e.style.animation = 'none'; } };
+    if (q.t === 'pg') {
+      area.querySelectorAll('.opt').forEach(function (b, k) {
+        b.disabled = true; var mk = b.querySelector('.mark');
+        if (k === q.ci) { cls(b, 'correct'); mk.textContent = '✓'; } else if (k === r.v) { cls(b, 'wrong'); mk.textContent = '✗'; } else { b.classList.add('dim'); }
+      });
+    } else if (q.t === 'bs') {
+      area.querySelectorAll('.opt').forEach(function (b, k) {
+        var val = k === 0; b.disabled = true; var mk = b.querySelector('.mark');
+        if (val === q.k) { cls(b, 'correct'); mk.textContent = '✓'; } else if (val === r.v) { cls(b, 'wrong'); mk.textContent = '✗'; } else { b.classList.add('dim'); }
+      });
+    } else if (q.t === 'jd') {
+      area.querySelectorAll('.pair').forEach(function (li, k) {
+        var sel = li.querySelector('select'); sel.value = String(r.v[k]); sel.disabled = true;
+        var good = r.v[k] === q.key[k]; li.classList.add(good ? 'ok' : 'no');
+        li.appendChild(el('span', 'st', good ? '✓ Pasangan benar' : '✗ Pasangan yang benar: ' + q.right[q.key[k]]));
+      });
+      var cb = $('#checkBtn'); if (cb) { cb.parentNode.remove(); }
+    } else if (q.t === 'pk') {
+      area.querySelectorAll('.opt').forEach(function (b, k) {
+        b.disabled = true; var mk = b.querySelector('.mark'), chk = b.querySelector('.chk'), on = !!r.v[k], ok = !!q.o[k].ok;
+        chk.textContent = on ? '✓' : '';
+        if (on && ok) { cls(b, 'correct'); mk.textContent = '✓'; } else if (on && !ok) { cls(b, 'wrong'); mk.textContent = '✗'; }
+        else if (!on && ok) { b.classList.add('missed'); mk.textContent = '!'; } else { b.classList.add('dim'); }
+      });
+      var cb2 = $('#checkBtn'); if (cb2) { cb2.parentNode.remove(); }
+    } else {
+      var pk2 = partsOK(q, r.v.p);
+      q.parts.forEach(function (p, k) {
+        var inp = $('#pt' + k); inp.value = r.v.p[k]; inp.disabled = true;
+        var good = pk2[k], d = inp.parentNode; d.classList.add(good ? 'ok' : 'no');
+        d.appendChild(el('p', 'st', good ? '✓ Benar' : '✗ Jawaban yang benar: ' + p.show));
+      });
+      var cb3 = $('#checkBtn'); if (cb3) { cb3.parentNode.remove(); }
+    }
+    var fb = $('#fb'); fb.textContent = '';
+    var box = el('div', 'fb ' + (r.ok ? 'good' : 'bad')); if (!fresh) { box.style.animation = 'none'; }
+    if (r.ok) {
+      box.appendChild(el('h3', '', 'Benar! Skor +' + r.s));
+      box.appendChild(el('p', '', PRAISE[(q.id * 7 + (fresh ? Math.floor(Math.random() * 3) : 0)) % PRAISE.length]));
+    } else {
+      box.appendChild(el('h3', '', 'Belum tepat. Skor ' + r.s));
+      var p1 = el('p'); p1.appendChild(document.createTextNode('Jawaban yang benar: ')); p1.appendChild(el('span', 'ans', correctText(q))); box.appendChild(p1);
+      box.appendChild(el('h4', '', 'Pembahasan'));
+      var ol = el('ol', 'steps'); q.e.forEach(function (x) { ol.appendChild(el('li', '', x)); }); box.appendChild(ol);
+    }
+    fb.appendChild(box);
+  }
+  function burst(x, y) {
+    if (reduce || !document.body.animate) { return; }
+    var cols = ['#c8102e', '#e5383b', '#9b0b22', '#f4978e', '#d4a017'];
+    var shapes = ['polygon(50% 0, 100% 100%, 0 100%)', 'polygon(0 0, 100% 0, 100% 100%, 0 100%)', 'polygon(50% 0, 100% 50%, 50% 100%, 0 50%)'];
+    for (var i = 0; i < 18; i++) {
+      var s = document.createElement('i'); s.className = 'cf'; s.style.left = x + 'px'; s.style.top = y + 'px';
+      s.style.background = cols[i % cols.length]; s.style.clipPath = shapes[i % 3]; document.body.appendChild(s);
+      var a = Math.random() * Math.PI * 2, d = 70 + Math.random() * 120;
+      var an = s.animate([
+        { transform: 'translate(0,0) rotate(0deg) scale(1)', opacity: 1 },
+        { transform: 'translate(' + Math.cos(a) * d + 'px,' + (Math.sin(a) * d + 40) + 'px) rotate(' + (Math.random() * 540 - 270) + 'deg) scale(.3)', opacity: 0 }
+      ], { duration: 800 + Math.random() * 500, easing: 'cubic-bezier(.15,.8,.3,1)' });
+      an.onfinish = (function (n) { return function () { n.remove(); }; })(s);
+    }
+  }
+  function go(d) {
+    var n = pos + d;
+    if (n < 0) { return; }
+    if (n >= N) { showResult(); return; }
+    pos = n; renderQ(); window.scrollTo(0, 0);
+  }
+
+  /* ---------- daftar soal ---------- */
+  function openNav() {
+    var body = $('#ovBody'); body.textContent = '';
+    SEC.forEach(function (s) {
+      var T = TY[s.t], t = el('div', 'ng-title', 'Bagian ' + s.k + ' · ' + T.n); t.style.setProperty('--c', T.v); body.appendChild(t);
+      var g = el('div', 'ng');
+      for (var i = s.from; i < s.to; i++) {
+        (function (i) {
+          var r = rec(i), b = el('button', 'nq', String(i + 1)); b.type = 'button';
+          b.setAttribute('aria-label', 'Soal ' + (i + 1) + (r ? (r.ok ? ', benar' : ', salah') : ', belum dijawab'));
+          if (r) { b.classList.add(r.ok ? 'ok' : 'no'); }
+          if (i === pos && !$('#sQuiz').hidden) { b.classList.add('cur'); }
+          b.addEventListener('click', function () { pos = i; closeNav(); show('sQuiz'); renderQ(); });
+          g.appendChild(b);
+        })(i);
+      }
+      body.appendChild(g);
+    });
+    $('#ov').hidden = false; $('#ovClose').focus();
+  }
+  function closeNav() { $('#ov').hidden = true; }
+
+  /* ---------- hasil ---------- */
+  var resetArmed = false;
+  function showResult() {
+    closeNav();
+    var sk = total(), nilai = sk * 100 / MAXSKOR, d = nDone();
+    setAccent('var(--good)'); show('sResult');
+    $('#scoreNum').textContent = sk;
+    $('#rName').textContent = st.name || 'Siswa';
+    $('#rScore').textContent = fmt(nilai);
+    $('#ring').style.setProperty('--p', nilai.toFixed(1));
+    $('#rFormula').textContent = 'Skor ' + sk + ' dari ' + MAXSKOR + ' · Nilai = ' + sk + ' × 100 ÷ ' + MAXSKOR + ' = ' + fmt(nilai);
+    var ttl, msg;
+    if (d < N) { ttl = 'Latihan belum selesai'; msg = 'Baru ' + d + ' dari ' + N + ' soal yang dijawab. Soal yang belum dijawab dihitung skor 0. Lanjutkan dulu untuk mendapat nilai akhir.'; }
+    else if (nilai >= 85) { ttl = 'Luar biasa, kamu hebat!'; msg = 'Nilaimu sangat tinggi. Pertahankan semangat belajarmu dan cintai budaya Indonesia.'; }
+    else if (nilai >= 70) { ttl = 'Bagus sekali!'; msg = 'Sedikit lagi sempurna. Baca ulang pembahasan soal yang salah, lalu coba lagi.'; }
+    else if (nilai >= 50) { ttl = 'Terus semangat!'; msg = 'Kamu sudah separuh jalan. Pelajari pembahasan soal yang salah supaya makin paham.'; }
+    else { ttl = 'Jangan menyerah!'; msg = 'Setiap soal yang salah adalah kesempatan belajar. Baca pembahasannya, lalu ulangi latihan.'; }
+    $('#rttl').textContent = ttl; $('#rMsg').textContent = msg;
+    var h = '<thead><tr><th scope="col">Bagian</th><th scope="col">Benar</th><th scope="col">Skor</th></tr></thead><tbody>';
+    SEC.forEach(function (s) {
+      var T = TY[s.t], n = s.to - s.from, ben = 0, sc = 0, i;
+      for (i = s.from; i < s.to; i++) { if (rec(i)) { sc += rec(i).s; if (rec(i).ok) { ben++; } } }
+      h += '<tr><th scope="row"><span class="dot" style="--c:' + T.v + '"></span>' + s.k + '. ' + T.n + '</th><td>' + ben + ' / ' + n + '</td><td>' + sc + ' / ' + n * T.max + '</td></tr>';
+    });
+    h += '</tbody><tfoot><tr><td>Jumlah</td><td></td><td>' + sk + ' / ' + MAXSKOR + '</td></tr></tfoot>';
+    $('#rTable').innerHTML = h;
+    $('#rReview').textContent = d < N ? 'Lanjutkan latihan' : 'Tinjau soal';
+    resetArmed = false; $('#rReset').textContent = 'Ulangi dari awal';
+  }
+
+  /* ---------- peristiwa ---------- */
+  $('#home').addEventListener('click', home);
+  $('#navBtn').addEventListener('click', openNav);
+  $('#ovClose').addEventListener('click', closeNav);
+  $('#ovResult').addEventListener('click', showResult);
+  $('#prev').addEventListener('click', function () { go(-1); });
+  $('#next').addEventListener('click', function () { go(1); });
+  $('#startBtn').addEventListener('click', begin);
+  $('#nama').addEventListener('keydown', function (e) { if (e.key === 'Enter') { begin(); } });
+  $('#nama').addEventListener('input', function () { $('#nameErr').textContent = ''; });
+  $('#newBtn').addEventListener('click', function () {
+    if (!newArmed) { newArmed = true; this.textContent = 'Yakin? Klik sekali lagi'; return; }
+    st = { name: '', ans: {} }; save(); home();
+  });
+  $('#rHome').addEventListener('click', home);
+  $('#rReview').addEventListener('click', function () {
+    var p = 0, d = nDone();
+    for (var i = 0; i < N; i++) { if (!rec(i)) { p = i; break; } }
+    pos = d < N ? p : 0; show('sQuiz'); renderQ();
+  });
+  $('#rReset').addEventListener('click', function () {
+    if (!resetArmed) { resetArmed = true; this.textContent = 'Yakin? Klik sekali lagi'; return; }
+    st.ans = {}; save(); pos = 0; show('sQuiz'); renderQ();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) { return; }
+    if (!$('#ov').hidden) { if (e.key === 'Escape') { closeNav(); } return; }
+    if ($('#sQuiz').hidden) { return; }
+    var tg = e.target && e.target.tagName;
+    if (tg === 'INPUT' || tg === 'TEXTAREA' || tg === 'SELECT') { return; }
+    var q = SOAL[pos], k = e.key.toLowerCase();
+    if (q.t === 'pg' && k.length === 1) {
+      var idx = 'abcd'.indexOf(k); if (idx < 0 && '1234'.indexOf(k) > -1) { idx = Number(k) - 1; }
+      if (idx > -1) { submit(idx); return; }
+    }
+    if (q.t === 'bs' && (k === 'b' || k === 's')) { submit(k === 'b'); return; }
+    if (e.key === 'ArrowRight') { go(1); } else if (e.key === 'ArrowLeft') { go(-1); }
+  });
+
+  renderRules();
+  home();
+})();
+
+</script>
+
+</body></html>
